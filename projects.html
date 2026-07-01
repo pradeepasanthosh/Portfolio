@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Projects —    Pradeepa</title>
+  <meta name="description" content="Case studies of    Pradeepa's engineering projects, including an ESP32 flood warning system, a photodiode light sensor, and a crop disease classifier." />
+  <meta name="author" content="   Pradeepa" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://example.com/projects.html" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Projects —    Pradeepa" />
+  <meta property="og:description" content="Case studies spanning embedded systems, IoT, and machine learning." />
+  <meta property="og:url" content="https://example.com/projects.html" />
+
+  <meta name="theme-color" content="#f7f4ec" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="wrapper">
+      <a class="site-logo" href="index.html">A<span>.</span>Pradeepa</a>
+      <nav class="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html" aria-current="page">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <section aria-labelledby="projects-heading">
+      <div class="wrapper">
+        <p class="eyebrow">Case studies</p>
+        <h1 id="projects-heading">Selected projects</h1>
+        <p class="lede">
+          Three projects that trace the path from raw sensor signal to a
+          usable interface &mdash; two on hardware, one purely in software.
+        </p>
+      </div>
+    </section>
+
+    <svg class="trace-divider" viewBox="0 0 1200 28" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+      <line class="trace-line" x1="0" y1="14" x2="1200" y2="14" />
+      <circle class="trace-via" cx="300" cy="14" r="6" />
+      <circle class="trace-via" cx="900" cy="14" r="6" />
+    </svg>
+
+    <section aria-label="Project case studies">
+      <div class="wrapper" style="display: grid; gap: 3rem;">
+
+        <article id="flood-node" aria-labelledby="flood-node-heading">
+          <p class="eyebrow">01 &middot; IoT / Embedded</p>
+          <h2 id="flood-node-heading">Flood Early-Warning Node</h2>
+          <p>
+            An ESP32-based sensor node combining a rain sensor, water-level
+            sensor, and DHT11 humidity/temperature module. Readings publish
+            to a Blynk IoT dashboard, and a companion Python/Tkinter desktop
+            app renders live circular gauges from the serial JSON stream.
+          </p>
+          <ul class="card-tags" aria-label="Technologies used">
+            <li>ESP32</li>
+            <li>Blynk</li>
+            <li>Python</li>
+            <li>Tkinter</li>
+          </ul>
+          <div class="card-links">
+            <a href="https://github.com/example/flood-node" aria-label="View Flood Early-Warning Node source code on GitHub">Source code</a>
+            <a href="#main-content">Back to top</a>
+          </div>
+        </article>
+
+        <article id="light-sensor" aria-labelledby="light-sensor-heading">
+          <p class="eyebrow">02 &middot; Embedded</p>
+          <h2 id="light-sensor-heading">Threshold Light Sensor</h2>
+          <p>
+            A photodiode-based ambient light monitor built on Arduino, with
+            an OLED display for live readings and a buzzer/LED alert when
+            light falls below a configurable threshold &mdash; useful for
+            greenhouse or storage monitoring.
+          </p>
+          <ul class="card-tags" aria-label="Technologies used">
+            <li>Arduino</li>
+            <li>Photodiode</li>
+            <li>OLED</li>
+            <li>C++</li>
+          </ul>
+          <div class="card-links">
+            <a href="https://github.com/example/light-sensor" aria-label="View Threshold Light Sensor source code on GitHub">Source code</a>
+            <a href="#main-content">Back to top</a>
+          </div>
+        </article>
+
+        <article id="crop-analyser" aria-labelledby="crop-analyser-heading">
+          <p class="eyebrow">03 &middot; Machine Learning</p>
+          <h2 id="crop-analyser-heading">Crop Disease Analyser</h2>
+          <p>
+            A Streamlit web app that classifies plant leaf photos across 38
+            disease categories using a MobileNetV3-Small backbone trained on
+            the PlantVillage dataset, then recommends a fertiliser or
+            treatment based on the predicted class.
+          </p>
+          <ul class="card-tags" aria-label="Technologies used">
+            <li>PyTorch</li>
+            <li>MobileNetV3</li>
+            <li>Streamlit</li>
+          </ul>
+          <div class="card-links">
+            <a href="https://github.com/example/crop-analyser" aria-label="View Crop Disease Analyser source code on GitHub">Source code</a>
+            <a href="#main-content">Back to top</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrapper footer-grid">
+      <p class="fine-print">&copy; 2026    Pradeepa. Built with semantic HTML5.</p>
+      <nav aria-label="Social media">
+        <ul class="social-list">
+          <li><a href="https://github.com/example">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/example">LinkedIn</a></li>
+          <li><a href="mailto:hello@example.com">Email</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>

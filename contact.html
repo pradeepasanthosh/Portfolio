@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Contact — Alex Pradeepa</title>
+  <meta name="description" content="Get in touch with Alex Pradeepa for internships, collaborations, or project inquiries via the accessible contact form or direct email and social links." />
+  <meta name="author" content="Alex Pradeepa" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://example.com/contact.html" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Contact — Alex Pradeepa" />
+  <meta property="og:description" content="Reach out for internships, collaborations, or project inquiries." />
+  <meta property="og:url" content="https://example.com/contact.html" />
+
+  <meta name="theme-color" content="#f7f4ec" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="wrapper">
+      <a class="site-logo" href="index.html">A<span>.</span>Pradeepa</a>
+      <nav class="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <section aria-labelledby="contact-heading">
+      <div class="wrapper">
+        <p class="eyebrow">Contact</p>
+        <h1 id="contact-heading">Let's build something.</h1>
+        <p class="lede">
+          Have a project, internship, or question? Send a message using the
+          form below, or reach out directly through email or social links.
+        </p>
+      </div>
+    </section>
+
+    <svg class="trace-divider" viewBox="0 0 1200 28" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+      <line class="trace-line" x1="0" y1="14" x2="1200" y2="14" />
+      <circle class="trace-via" cx="250" cy="14" r="6" />
+      <circle class="trace-via" cx="850" cy="14" r="6" />
+    </svg>
+
+    <section aria-label="Contact form and direct details">
+      <div class="wrapper content-grid">
+
+        <div>
+          <h2 id="form-heading">Send a message</h2>
+
+          <!-- role="status" + aria-live announces success/error to screen readers -->
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+
+          <form
+            id="contact-form"
+            class="form-layout"
+            action="https://example.com/submit-contact"
+            method="post"
+            novalidate
+            aria-labelledby="form-heading"
+          >
+            <fieldset>
+              <legend>Your details</legend>
+
+              <div class="field">
+                <label for="name">
+                  Full name <span class="required-flag" aria-hidden="true">*</span>
+                </label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  autocomplete="name"
+                  required
+                  aria-required="true"
+                  aria-describedby="name-hint name-error"
+                />
+                <span id="name-hint" class="field-hint">As you'd like to be addressed.</span>
+                <span id="name-error" class="field-error" role="alert">Please enter your name.</span>
+              </div>
+
+              <div class="field">
+                <label for="email">
+                  Email address <span class="required-flag" aria-hidden="true">*</span>
+                </label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  autocomplete="email"
+                  required
+                  aria-required="true"
+                  aria-describedby="email-hint email-error"
+                />
+                <span id="email-hint" class="field-hint">We'll only use this to reply to you.</span>
+                <span id="email-error" class="field-error" role="alert">Please enter a valid email address.</span>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>Your message</legend>
+
+              <div class="field">
+                <label for="subject">
+                  Subject <span class="required-flag" aria-hidden="true">*</span>
+                </label>
+                <input
+                  type="text"
+                  id="subject"
+                  name="subject"
+                  required
+                  aria-required="true"
+                  aria-describedby="subject-error"
+                />
+                <span id="subject-error" class="field-error" role="alert">Please add a subject.</span>
+              </div>
+
+              <div class="field">
+                <label for="message">
+                  Message <span class="required-flag" aria-hidden="true">*</span>
+                </label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="6"
+                  required
+                  aria-required="true"
+                  aria-describedby="message-hint message-error"
+                ></textarea>
+                <span id="message-hint" class="field-hint">Tell me a little about your project or question.</span>
+                <span id="message-error" class="field-error" role="alert">Please enter a message.</span>
+              </div>
+            </fieldset>
+
+            <div class="field">
+              <label for="topic">Topic</label>
+              <select id="topic" name="topic" autocomplete="off">
+                <option value="internship">Internship opportunity</option>
+                <option value="collaboration">Project collaboration</option>
+                <option value="general">General question</option>
+              </select>
+            </div>
+
+            <div>
+              <button type="submit" class="button button--primary">Send message</button>
+            </div>
+
+            <p class="field-hint">
+              Fields marked <span class="required-flag" aria-hidden="true">*</span>
+              <span class="visually-hidden">(required)</span> are required.
+            </p>
+          </form>
+        </div>
+
+        <aside aria-labelledby="direct-heading">
+          <div class="fact-panel">
+            <h2 id="direct-heading">Direct details</h2>
+            <dl class="contact-info-list">
+              <div>
+                <dt>Email</dt>
+                <dd><a href="mailto:hello@example.com">hello@example.com</a></dd>
+              </div>
+              <div>
+                <dt>Location</dt>
+                <dd>Tamil Nadu, India</dd>
+              </div>
+              <div>
+                <dt>GitHub</dt>
+                <dd><a href="https://github.com/example">github.com/example</a></dd>
+              </div>
+              <div>
+                <dt>LinkedIn</dt>
+                <dd><a href="https://www.linkedin.com/in/example">linkedin.com/in/example</a></dd>
+              </div>
+            </dl>
+          </div>
+        </aside>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrapper footer-grid">
+      <p class="fine-print">&copy; 2026 Alex Pradeepa. Built with semantic HTML5.</p>
+      <nav aria-label="Social media">
+        <ul class="social-list">
+          <li><a href="https://github.com/example">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/example">LinkedIn</a></li>
+          <li><a href="mailto:hello@example.com">Email</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    // Lightweight, dependency-free accessible validation.
+    // Invalid fields get aria-invalid + their inline error shown;
+    // focus moves to the first invalid field; status text is
+    // announced once via the aria-live region.
+    (function () {
+      var form = document.getElementById('contact-form');
+      var status = document.getElementById('form-status');
+
+      function setFieldState(field, valid) {
+        var wrapper = field.closest('.field');
+        if (!wrapper) return;
+        wrapper.classList.toggle('has-error', !valid);
+        field.setAttribute('aria-invalid', String(!valid));
+      }
+
+      form.addEventListener('submit', function (event) {
+        event.preventDefault();
+        var fields = form.querySelectorAll('[required]');
+        var firstInvalid = null;
+
+        fields.forEach(function (field) {
+          var valid = field.checkValidity();
+          setFieldState(field, valid);
+          if (!valid && !firstInvalid) {
+            firstInvalid = field;
+          }
+        });
+
+        if (firstInvalid) {
+          status.textContent = 'There is a problem with your submission. Please review the highlighted fields.';
+          firstInvalid.focus();
+          return;
+        }
+
+        status.textContent = 'Thanks — your message has been sent. I will reply within a couple of days.';
+        form.reset();
+      });
+    })();
+  </script>
+
+</body>
+</html>
